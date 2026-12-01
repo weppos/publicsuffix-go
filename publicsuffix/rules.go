@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 73edc2 (Fri Nov 27 12:48:23 2026)"
+const ListVersion = "PSL version 72bb6b (Tue Dec  1 05:58:04 2026)"
 
-func DefaultRules() [10507]Rule {
+func DefaultRules() [10514]Rule {
 	return r
 }
 
-var r = [10507]Rule{
+var r = [10514]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -7983,6 +7983,7 @@ var r = [10507]Rule{
 	{1, "cdn.prod.atlassian-dev.net", 4, true},
 	{1, "space.fast", 2, true},
 	{1, "view.fast", 2, true},
+	{1, "deed.page", 2, true},
 	{1, "myfritz.link", 2, true},
 	{1, "myfritz.net", 2, true},
 	{2, "awdev.ca", 3, true},
@@ -8239,6 +8240,7 @@ var r = [10507]Rule{
 	{1, "myhome-server.de", 2, true},
 	{1, "ddnss.org", 2, true},
 	{1, "debian.net", 2, true},
+	{1, "deepdynamic.space", 2, true},
 	{1, "definima.io", 2, true},
 	{1, "definima.net", 2, true},
 	{1, "deno.dev", 2, true},
@@ -8825,6 +8827,7 @@ var r = [10507]Rule{
 	{1, "app.os.fedoraproject.org", 4, true},
 	{1, "app.os.stg.fedoraproject.org", 5, true},
 	{1, "mydobiss.com", 2, true},
+	{1, "ferrite.run", 2, true},
 	{1, "fh-muenster.io", 2, true},
 	{1, "payload.dev", 2, true},
 	{1, "figma.site", 2, true},
@@ -8858,6 +8861,7 @@ var r = [10507]Rule{
 	{1, "kz.ci", 2, true},
 	{1, "xyz.ci", 2, true},
 	{1, "freemyip.com", 2, true},
+	{1, "freshasite.com", 2, true},
 	{2, "frusky.de", 3, true},
 	{1, "wien.funkfeuer.at", 3, true},
 	{1, "xwx.me", 2, true},
@@ -9996,6 +10000,8 @@ var r = [10507]Rule{
 	{1, "rub.de", 2, true},
 	{1, "ruhr-uni-bochum.de", 2, true},
 	{1, "io.noc.ruhr-uni-bochum.de", 4, true},
+	{1, "runable.site", 2, true},
+	{1, "runable.tech", 2, true},
 	{1, "xn--90amc.xn--p1acf", 2, true},
 	{1, "xn--j1aef.xn--p1acf", 2, true},
 	{1, "xn--j1ael8b.xn--p1acf", 2, true},
@@ -10346,6 +10352,7 @@ var r = [10507]Rule{
 	{1, "cust.prod.thingdust.io", 4, true},
 	{1, "cust.testing.thingdust.io", 4, true},
 	{1, "reservd.testing.thingdust.io", 4, true},
+	{1, "threadedstack.dev", 2, true},
 	{1, "tickets.io", 2, true},
 	{1, "t3.storage.dev", 3, true},
 	{1, "t3.storageapi.dev", 3, true},
