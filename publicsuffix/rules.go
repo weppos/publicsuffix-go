@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 72bb6b (Tue Dec  1 05:58:04 2026)"
+const ListVersion = "PSL version c65e8b (Tue Dec  1 18:26:33 2026)"
 
-func DefaultRules() [10514]Rule {
+func DefaultRules() [10527]Rule {
 	return r
 }
 
-var r = [10514]Rule{
+var r = [10527]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -6977,6 +6977,7 @@ var r = [10514]Rule{
 	{1, "611.to", 2, true},
 	{1, "a2hosted.com", 2, true},
 	{1, "cpserver.com", 2, true},
+	{1, "abasthan.app", 2, true},
 	{1, "abyme.dev", 2, true},
 	{1, "activetrail.biz", 2, true},
 	{1, "myaddr.dev", 2, true},
@@ -7963,6 +7964,7 @@ var r = [10514]Rule{
 	{2, "appwrite.run", 3, true},
 	{1, "on-aptible.com", 2, true},
 	{1, "f5.si", 2, true},
+	{1, "artifen.site", 2, true},
 	{1, "arvanedge.ir", 2, true},
 	{1, "user.aseinet.ne.jp", 4, true},
 	{1, "gv.vc", 2, true},
@@ -8027,6 +8029,7 @@ var r = [10514]Rule{
 	{1, "square7.de", 2, true},
 	{1, "bplaced.net", 2, true},
 	{1, "square7.net", 2, true},
+	{1, "brainerce.app", 2, true},
 	{1, "brave.app", 2, true},
 	{2, "s.brave.app", 4, true},
 	{1, "brave.dev", 2, true},
@@ -8307,6 +8310,8 @@ var r = [10514]Rule{
 	{1, "co.scot", 2, true},
 	{1, "me.scot", 2, true},
 	{1, "org.scot", 2, true},
+	{1, "draftbit.dev", 2, true},
+	{1, "draftbit.page", 2, true},
 	{1, "drayddns.com", 2, true},
 	{1, "shoparena.pl", 2, true},
 	{1, "dreamhosters.com", 2, true},
@@ -8841,6 +8846,7 @@ var r = [10514]Rule{
 	{1, "flutterflow.app", 2, true},
 	{1, "sprites.app", 2, true},
 	{1, "fly.dev", 2, true},
+	{1, "flypod.page", 2, true},
 	{1, "e2b.app", 2, true},
 	{1, "framer.ai", 2, true},
 	{1, "framer.app", 2, true},
@@ -9368,6 +9374,7 @@ var r = [10514]Rule{
 	{1, "loginline.services", 2, true},
 	{1, "loginline.site", 2, true},
 	{1, "lohmus.me", 2, true},
+	{2, "loop32.app", 3, true},
 	{1, "lovable.app", 2, true},
 	{1, "auth.lovable.app", 3, true},
 	{1, "lovableproject.com", 2, true},
@@ -9879,6 +9886,7 @@ var r = [10514]Rule{
 	{1, "srv.us", 2, true},
 	{1, "gh.srv.us", 3, true},
 	{1, "gl.srv.us", 3, true},
+	{1, "pdaspace.cz", 2, true},
 	{1, "mypep.link", 2, true},
 	{1, "pplx.app", 2, true},
 	{1, "phronusercontent.com", 2, true},
@@ -9945,6 +9953,8 @@ var r = [10514]Rule{
 	{1, "ladesk.com", 2, true},
 	{2, "qualyhqpartner.com", 3, true},
 	{2, "qualyhqportal.com", 3, true},
+	{1, "apps.aos.quanticxusercontent.com", 4, true},
+	{1, "apps.aos.qa.quanticxusercontent.com", 5, true},
 	{1, "qbuser.com", 2, true},
 	{2, "quipelements.com", 3, true},
 	{1, "vapor.cloud", 2, true},
@@ -10490,6 +10500,8 @@ var r = [10514]Rule{
 	{1, "staging.wordsmithmcpcontent.com", 3, true},
 	{1, "wpenginepowered.com", 2, true},
 	{1, "js.wpenginepowered.com", 3, true},
+	{1, "myxclade.com", 2, true},
+	{1, "api.myxclade.com", 3, true},
 	{2, "xenonconnect.de", 3, true},
 	{1, "half.host", 2, true},
 	{1, "xport.free", 2, true},
@@ -10521,6 +10533,7 @@ var r = [10514]Rule{
 	{1, "basicserver.io", 2, true},
 	{1, "virtualserver.io", 2, true},
 	{1, "enterprisecloud.nu", 2, true},
+	{1, "zite.so", 2, true},
 	{1, "zone.id", 2, true},
 	{1, "nett.to", 2, true},
 	{1, "zabc.net", 2, true},
