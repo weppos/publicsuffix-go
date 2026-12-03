@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version c65e8b (Tue Dec  1 18:26:33 2026)"
+const ListVersion = "PSL version bbe3e3 (Wed Dec  2 10:00:41 2026)"
 
-func DefaultRules() [10527]Rule {
+func DefaultRules() [10536]Rule {
 	return r
 }
 
-var r = [10527]Rule{
+var r = [10536]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -6974,6 +6974,7 @@ var r = [10527]Rule{
 	{1, "cc.ua", 2, true},
 	{1, "inf.ua", 2, true},
 	{1, "ltd.ua", 2, true},
+	{1, "1sol.pk", 2, true},
 	{1, "611.to", 2, true},
 	{1, "a2hosted.com", 2, true},
 	{1, "cpserver.com", 2, true},
@@ -7956,6 +7957,7 @@ var r = [10527]Rule{
 	{2, "us-west-1.r.cloud.int.apple", 6, true},
 	{2, "us-west-2.r.cloud.int.apple", 6, true},
 	{2, "us-west-3.r.cloud.int.apple", 6, true},
+	{1, "applippli.site", 2, true},
 	{1, "appspacehosted.com", 2, true},
 	{1, "appspaceusercontent.com", 2, true},
 	{1, "appudo.net", 2, true},
@@ -8319,6 +8321,7 @@ var r = [10527]Rule{
 	{1, "duckdns.org", 2, true},
 	{1, "dy.fi", 2, true},
 	{1, "tunk.org", 2, true},
+	{1, "dyn.ninja", 2, true},
 	{1, "dyndns.biz", 2, true},
 	{1, "for-better.biz", 2, true},
 	{1, "for-more.biz", 2, true},
@@ -8647,6 +8650,7 @@ var r = [10527]Rule{
 	{1, "rt.ht", 2, true},
 	{1, "elementor.cloud", 2, true},
 	{1, "elementor.cool", 2, true},
+	{1, "elf.site", 2, true},
 	{1, "emergent.cloud", 2, true},
 	{1, "preview.emergentagent.com", 3, true},
 	{1, "emergent.host", 2, true},
@@ -9099,6 +9103,7 @@ var r = [10527]Rule{
 	{1, "ravendb.community", 2, true},
 	{1, "development.run", 2, true},
 	{1, "ravendb.run", 2, true},
+	{1, "hidns.cc", 2, true},
 	{1, "hidns.co", 2, true},
 	{1, "hidns.vip", 2, true},
 	{1, "homesklep.pl", 2, true},
@@ -10293,7 +10298,7 @@ var r = [10527]Rule{
 	{1, "atl.jelastic.vps-host.net", 4, true},
 	{1, "njs.jelastic.vps-host.net", 4, true},
 	{1, "ric.jelastic.vps-host.net", 4, true},
-	{1, "strw.app", 2, true},
+	{2, "strw.app", 3, true},
 	{1, "streak-link.com", 2, true},
 	{1, "streaklinks.com", 2, true},
 	{1, "streakusercontent.com", 2, true},
@@ -10408,6 +10413,7 @@ var r = [10527]Rule{
 	{1, "hk.org", 2, true},
 	{1, "it.com", 2, true},
 	{1, "umso.co", 2, true},
+	{1, "lifedb.host", 2, true},
 	{1, "uncld.dev", 2, true},
 	{1, "unison-services.cloud", 2, true},
 	{1, "virtual-user.de", 2, true},
@@ -10436,6 +10442,7 @@ var r = [10527]Rule{
 	{1, "2038.io", 2, true},
 	{1, "vibekit.page", 2, true},
 	{1, "v-info.info", 2, true},
+	{1, "visordeploy.com", 2, true},
 	{1, "vistablog.ir", 2, true},
 	{1, "deus-canvas.com", 2, true},
 	{1, "vivenushop.com", 2, true},
@@ -10511,6 +10518,7 @@ var r = [10527]Rule{
 	{1, "demon.nl", 2, true},
 	{1, "xs4all.space", 2, true},
 	{1, "xtooldevice.com", 2, true},
+	{2, "xver.run", 3, true},
 	{1, "yandexcloud.net", 2, true},
 	{1, "storage.yandexcloud.net", 3, true},
 	{1, "website.yandexcloud.net", 3, true},
@@ -10537,6 +10545,7 @@ var r = [10527]Rule{
 	{1, "zone.id", 2, true},
 	{1, "nett.to", 2, true},
 	{1, "zabc.net", 2, true},
+	{1, "zzo.kr", 2, true},
 }
 
 func init() {
