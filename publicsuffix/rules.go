@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version bbe3e3 (Wed Dec  2 10:00:41 2026)"
+const ListVersion = "PSL version adbe35 (Thu Dec  3 12:10:58 2026)"
 
-func DefaultRules() [10536]Rule {
+func DefaultRules() [10537]Rule {
 	return r
 }
 
-var r = [10536]Rule{
+var r = [10537]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -8874,7 +8874,6 @@ var r = [10536]Rule{
 	{1, "freshasite.com", 2, true},
 	{2, "frusky.de", 3, true},
 	{1, "wien.funkfeuer.at", 3, true},
-	{1, "xwx.me", 2, true},
 	{1, "fusebase.site", 2, true},
 	{1, "daemon.asia", 2, true},
 	{1, "dix.asia", 2, true},
@@ -9092,7 +9091,7 @@ var r = [10536]Rule{
 	{1, "heliohost.us", 2, true},
 	{1, "hepforge.org", 2, true},
 	{1, "onhercules.app", 2, true},
-	{1, "hercules-app.com", 2, true},
+	{2, "hercules.cloud", 3, true},
 	{1, "hercules-dev.com", 2, true},
 	{1, "here.now", 2, true},
 	{1, "herokuapp.com", 2, true},
@@ -10224,6 +10223,7 @@ var r = [10536]Rule{
 	{1, "streamlit.app", 2, true},
 	{1, "streamlitapp.com", 2, true},
 	{1, "try-snowplow.com", 2, true},
+	{1, "mysoftr.app", 2, true},
 	{1, "softr.app", 2, true},
 	{1, "mafelo.net", 2, true},
 	{1, "sol.site", 2, true},
@@ -10396,6 +10396,7 @@ var r = [10536]Rule{
 	{1, "lima-city.rocks", 2, true},
 	{1, "webspace.rocks", 2, true},
 	{1, "lima.zone", 2, true},
+	{1, "xwx.me", 2, true},
 	{2, "transurl.be", 3, true},
 	{2, "transurl.eu", 3, true},
 	{1, "site.transip.me", 3, true},
