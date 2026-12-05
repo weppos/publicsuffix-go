@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version adbe35 (Thu Dec  3 12:10:58 2026)"
+const ListVersion = "PSL version e2bbdd (Sat Dec  5 06:25:27 2026)"
 
-func DefaultRules() [10537]Rule {
+func DefaultRules() [10545]Rule {
 	return r
 }
 
-var r = [10537]Rule{
+var r = [10545]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -8011,6 +8011,7 @@ var r = [10537]Rule{
 	{2, "beget.app", 3, true},
 	{2, "begetcdn.cloud", 3, true},
 	{1, "pages.gay", 2, true},
+	{1, "bigscoots-staging.com", 2, true},
 	{1, "bnr.la", 2, true},
 	{1, "bitbucket.io", 2, true},
 	{1, "ship.place", 2, true},
@@ -8279,6 +8280,7 @@ var r = [10537]Rule{
 	{1, "dfirma.pl", 2, true},
 	{1, "dkonto.pl", 2, true},
 	{1, "you2.pl", 2, true},
+	{1, "digicompute.dev", 2, true},
 	{1, "ondigitalocean.app", 2, true},
 	{2, "digitaloceanspaces.com", 3, true},
 	{1, "qzz.io", 2, true},
@@ -8854,7 +8856,9 @@ var r = [10537]Rule{
 	{1, "e2b.app", 2, true},
 	{1, "framer.ai", 2, true},
 	{1, "framer.app", 2, true},
+	{1, "frmr.app", 2, true},
 	{1, "framercanvas.com", 2, true},
+	{1, "framersandbox.com", 2, true},
 	{1, "framer.media", 2, true},
 	{1, "framer.photos", 2, true},
 	{1, "framer.website", 2, true},
@@ -9310,6 +9314,7 @@ var r = [10537]Rule{
 	{1, "kaas.gg", 2, true},
 	{1, "khplay.nl", 2, true},
 	{1, "kapsi.fi", 2, true},
+	{1, "kgdrop.com", 2, true},
 	{1, "kdns.fr", 2, true},
 	{1, "ezproxy.kuleuven.be", 3, true},
 	{1, "kuleuven.cloud", 2, true},
@@ -10524,6 +10529,9 @@ var r = [10537]Rule{
 	{1, "storage.yandexcloud.net", 3, true},
 	{1, "website.yandexcloud.net", 3, true},
 	{1, "sourcecraft.site", 2, true},
+	{1, "html2site.com", 2, true},
+	{1, "c-om.kr", 2, true},
+	{1, "c-om.us", 2, true},
 	{1, "official.academy", 2, true},
 	{1, "yolasite.com", 2, true},
 	{1, "loc.cc", 2, true},
