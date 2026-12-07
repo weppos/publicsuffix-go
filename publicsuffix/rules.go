@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version adbe35 (Thu Dec  3 12:10:58 2026)"
+const ListVersion = "PSL version 52b56c (Sun Dec  6 16:50:56 2026)"
 
-func DefaultRules() [10537]Rule {
+func DefaultRules() [10559]Rule {
 	return r
 }
 
-var r = [10537]Rule{
+var r = [10559]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -8011,6 +8011,7 @@ var r = [10537]Rule{
 	{2, "beget.app", 3, true},
 	{2, "begetcdn.cloud", 3, true},
 	{1, "pages.gay", 2, true},
+	{1, "bigscoots-staging.com", 2, true},
 	{1, "bnr.la", 2, true},
 	{1, "bitbucket.io", 2, true},
 	{1, "ship.place", 2, true},
@@ -8279,6 +8280,7 @@ var r = [10537]Rule{
 	{1, "dfirma.pl", 2, true},
 	{1, "dkonto.pl", 2, true},
 	{1, "you2.pl", 2, true},
+	{1, "digicompute.dev", 2, true},
 	{1, "ondigitalocean.app", 2, true},
 	{2, "digitaloceanspaces.com", 3, true},
 	{1, "qzz.io", 2, true},
@@ -8289,8 +8291,11 @@ var r = [10537]Rule{
 	{1, "discordsez.com", 2, true},
 	{1, "jozi.biz", 2, true},
 	{1, "ccwu.cc", 2, true},
+	{1, "bot.cd", 2, true},
 	{1, "cc.cd", 2, true},
+	{1, "l.cd", 2, true},
 	{1, "us.ci", 2, true},
+	{1, "bbroot.com", 2, true},
 	{1, "de5.net", 2, true},
 	{1, "dnshome.at", 2, true},
 	{1, "resolve.bar", 2, true},
@@ -8851,10 +8856,13 @@ var r = [10537]Rule{
 	{1, "sprites.app", 2, true},
 	{1, "fly.dev", 2, true},
 	{1, "flypod.page", 2, true},
+	{1, "foundable.app", 2, true},
 	{1, "e2b.app", 2, true},
 	{1, "framer.ai", 2, true},
 	{1, "framer.app", 2, true},
+	{1, "frmr.app", 2, true},
 	{1, "framercanvas.com", 2, true},
+	{1, "framersandbox.com", 2, true},
 	{1, "framer.media", 2, true},
 	{1, "framer.photos", 2, true},
 	{1, "framer.website", 2, true},
@@ -9310,6 +9318,7 @@ var r = [10537]Rule{
 	{1, "kaas.gg", 2, true},
 	{1, "khplay.nl", 2, true},
 	{1, "kapsi.fi", 2, true},
+	{1, "kgdrop.com", 2, true},
 	{1, "kdns.fr", 2, true},
 	{1, "ezproxy.kuleuven.be", 3, true},
 	{1, "kuleuven.cloud", 2, true},
@@ -9353,6 +9362,7 @@ var r = [10537]Rule{
 	{1, "co.network", 2, true},
 	{1, "co.place", 2, true},
 	{1, "co.technology", 2, true},
+	{2, "litng.ai", 3, true},
 	{1, "linkyard-cloud.ch", 2, true},
 	{1, "linkyard.cloud", 2, true},
 	{1, "linkyhost.page", 2, true},
@@ -9610,6 +9620,7 @@ var r = [10537]Rule{
 	{1, "yali.mythic-beasts.com", 3, true},
 	{1, "cust.retrosnub.co.uk", 4, true},
 	{1, "ui.nabu.casa", 3, true},
+	{1, "nanou.page", 2, true},
 	{1, "kr.object.fin-ncloudstorage.com", 4, true},
 	{1, "s3-website.kr.object.fin-ncloudstorage.com", 5, true},
 	{1, "kr.object.private.fin-ncloudstorage.com", 5, true},
@@ -9907,6 +9918,7 @@ var r = [10537]Rule{
 	{2, "tst.site", 3, true},
 	{1, "playcode.site", 2, true},
 	{1, "pley.games", 2, true},
+	{1, "cans.page", 2, true},
 	{1, "onporter.run", 2, true},
 	{1, "co.bn", 2, true},
 	{1, "postman-echo.com", 2, true},
@@ -10205,6 +10217,7 @@ var r = [10537]Rule{
 	{1, "sinaapp.com", 2, true},
 	{1, "vipsinaapp.com", 2, true},
 	{1, "siteleaf.net", 2, true},
+	{1, "skyscribe.site", 2, true},
 	{1, "sliplane.app", 2, true},
 	{1, "small-web.org", 2, true},
 	{1, "aeroport.fr", 2, true},
@@ -10306,6 +10319,7 @@ var r = [10537]Rule{
 	{1, "user.srcf.net", 3, true},
 	{1, "utwente.io", 2, true},
 	{1, "temp-dns.com", 2, true},
+	{1, "suddn.page", 2, true},
 	{1, "supabase.co", 2, true},
 	{1, "realtime.supabase.co", 3, true},
 	{1, "storage.supabase.co", 3, true},
@@ -10433,6 +10447,7 @@ var r = [10537]Rule{
 	{1, "v.ua", 2, true},
 	{1, "val.run", 2, true},
 	{1, "web.val.run", 3, true},
+	{1, "preview.vekrunapp.com", 3, true},
 	{1, "vercel.app", 2, true},
 	{1, "v0.build", 2, true},
 	{1, "vercel.dev", 2, true},
@@ -10470,6 +10485,10 @@ var r = [10537]Rule{
 	{1, "wpsquared.site", 2, true},
 	{2, "wadl.top", 3, true},
 	{1, "remotewd.com", 2, true},
+	{1, "editor-canvas.weweb.app", 3, true},
+	{1, "editor-canvas-dev.weweb.app", 3, true},
+	{1, "production.weweb.app", 3, true},
+	{1, "staging.weweb.app", 3, true},
 	{1, "box.ca", 2, true},
 	{1, "pages.wiardweb.com", 3, true},
 	{1, "toolforge.org", 2, true},
@@ -10524,6 +10543,9 @@ var r = [10537]Rule{
 	{1, "storage.yandexcloud.net", 3, true},
 	{1, "website.yandexcloud.net", 3, true},
 	{1, "sourcecraft.site", 2, true},
+	{1, "html2site.com", 2, true},
+	{1, "c-om.kr", 2, true},
+	{1, "c-om.us", 2, true},
 	{1, "official.academy", 2, true},
 	{1, "yolasite.com", 2, true},
 	{1, "loc.cc", 2, true},
