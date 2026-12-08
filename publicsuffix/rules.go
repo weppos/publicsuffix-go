@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 52b56c (Sun Dec  6 16:50:56 2026)"
+const ListVersion = "PSL version 8b4c3b (Mon Dec  7 19:39:55 2026)"
 
-func DefaultRules() [10559]Rule {
+func DefaultRules() [10568]Rule {
 	return r
 }
 
-var r = [10559]Rule{
+var r = [10568]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -6996,7 +6996,9 @@ var r = [10559]Rule{
 	{1, "aem.reviews", 2, true},
 	{1, "adobeio-static.net", 2, true},
 	{1, "adobeioruntime.net", 2, true},
+	{1, "getadri.app", 2, true},
 	{1, "africa.com", 2, true},
+	{1, "agent37.app", 2, true},
 	{1, "agental.site", 2, true},
 	{2, "auiusercontent.com", 3, true},
 	{1, "agilevibes.app", 2, true},
@@ -7933,6 +7935,7 @@ var r = [10559]Rule{
 	{1, "cdn.amba.host", 3, true},
 	{1, "fn.amba.host", 3, true},
 	{1, "go.amba.host", 3, true},
+	{1, "onamp.dev", 2, true},
 	{1, "opentunnel.xyz", 2, true},
 	{1, "antagonist.cloud", 2, true},
 	{1, "claude.app", 2, true},
@@ -8176,6 +8179,7 @@ var r = [10559]Rule{
 	{1, "codepen.dev", 2, true},
 	{1, "csb.app", 2, true},
 	{1, "preview.csb.app", 3, true},
+	{1, "codigate.app", 2, true},
 	{1, "co.nl", 2, true},
 	{1, "co.no", 2, true},
 	{2, "devinapps.com", 3, true},
@@ -9166,6 +9170,7 @@ var r = [10559]Rule{
 	{1, "oninferno.net", 2, true},
 	{1, "info.cx", 2, true},
 	{1, "infusion-ai.cloud", 2, true},
+	{1, "int.yt", 2, true},
 	{1, "ac.leg.br", 3, true},
 	{1, "al.leg.br", 3, true},
 	{1, "am.leg.br", 3, true},
@@ -9879,6 +9884,7 @@ var r = [10559]Rule{
 	{2, "oraclegovcloudapps.uk", 3, true},
 	{1, "tech.orange", 2, true},
 	{1, "can.re", 2, true},
+	{1, "var.re", 2, true},
 	{1, "authgear-staging.com", 2, true},
 	{1, "authgearapps.com", 2, true},
 	{1, "outsystemscloud.com", 2, true},
@@ -10200,6 +10206,7 @@ var r = [10559]Rule{
 	{1, "yicp.fun", 2, true},
 	{1, "zicp.fun", 2, true},
 	{1, "sheezy.games", 2, true},
+	{1, "shipo.dev", 2, true},
 	{1, "shipstatic.com", 2, true},
 	{1, "myshopblocks.com", 2, true},
 	{1, "myshopify.com", 2, true},
@@ -10484,6 +10491,7 @@ var r = [10559]Rule{
 	{1, "cpanel.site", 2, true},
 	{1, "wpsquared.site", 2, true},
 	{2, "wadl.top", 3, true},
+	{1, "wwxx.uk", 2, true},
 	{1, "remotewd.com", 2, true},
 	{1, "editor-canvas.weweb.app", 3, true},
 	{1, "editor-canvas-dev.weweb.app", 3, true},
@@ -10568,6 +10576,7 @@ var r = [10559]Rule{
 	{1, "zone.id", 2, true},
 	{1, "nett.to", 2, true},
 	{1, "zabc.net", 2, true},
+	{1, "zz.ac", 2, true},
 	{1, "zzo.kr", 2, true},
 }
 
