@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 8b4c3b (Mon Dec  7 19:39:55 2026)"
+const ListVersion = "PSL version 46320c (Tue Dec  8 20:44:53 2026)"
 
-func DefaultRules() [10568]Rule {
+func DefaultRules() [10575]Rule {
 	return r
 }
 
-var r = [10568]Rule{
+var r = [10575]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -8214,6 +8214,7 @@ var r = [10568]Rule{
 	{1, "static-access.net", 2, true},
 	{1, "craft.me", 2, true},
 	{1, "realm.cz", 2, true},
+	{1, "ctfd.io", 2, true},
 	{1, "crbts.app", 2, true},
 	{1, "cfolks.pl", 2, true},
 	{1, "cyon.link", 2, true},
@@ -8865,10 +8866,13 @@ var r = [10568]Rule{
 	{1, "framer.ai", 2, true},
 	{1, "framer.app", 2, true},
 	{1, "frmr.app", 2, true},
+	{1, "frmr.build", 2, true},
 	{1, "framercanvas.com", 2, true},
 	{1, "framersandbox.com", 2, true},
+	{1, "frmr.link", 2, true},
 	{1, "framer.media", 2, true},
 	{1, "framer.photos", 2, true},
+	{1, "frmr.run", 2, true},
 	{1, "framer.website", 2, true},
 	{1, "framer.wiki", 2, true},
 	{2, "0e.vc", 3, true},
@@ -9343,6 +9347,7 @@ var r = [10568]Rule{
 	{1, "krellian.net", 2, true},
 	{1, "co.de", 2, true},
 	{1, "lambforge.app", 2, true},
+	{1, "lancert.dev", 2, true},
 	{1, "shiptoday.app", 2, true},
 	{1, "shiptoday.build", 2, true},
 	{1, "laravel.cloud", 2, true},
@@ -9591,6 +9596,8 @@ var r = [10568]Rule{
 	{1, "csx.cc", 2, true},
 	{1, "miren.app", 2, true},
 	{1, "miren.systems", 2, true},
+	{1, "apps.mistral.run", 3, true},
+	{1, "cloud.mistral.run", 3, true},
 	{1, "mydbserver.com", 2, true},
 	{1, "webspaceconfig.de", 2, true},
 	{1, "mittwald.info", 2, true},
