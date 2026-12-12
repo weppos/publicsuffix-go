@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 46320c (Tue Dec  8 20:44:53 2026)"
+const ListVersion = "PSL version c8a571 (Fri Dec 11 12:59:06 2026)"
 
-func DefaultRules() [10575]Rule {
+func DefaultRules() [10590]Rule {
 	return r
 }
 
-var r = [10575]Rule{
+var r = [10590]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -7995,6 +7995,7 @@ var r = [10575]Rule{
 	{1, "myfritz.net", 2, true},
 	{2, "awdev.ca", 3, true},
 	{2, "advisor.ws", 3, true},
+	{1, "frame.awenusercontent.com", 3, true},
 	{1, "ecommerce-shop.pl", 2, true},
 	{1, "b-data.io", 2, true},
 	{1, "balena-devices.com", 2, true},
@@ -8192,9 +8193,13 @@ var r = [10575]Rule{
 	{1, "prod.enter.pro", 3, true},
 	{1, "convex.app", 2, true},
 	{1, "convex.cloud", 2, true},
+	{1, "ap-southeast-2.convex.cloud", 3, true},
+	{1, "ca-central-1.convex.cloud", 3, true},
 	{1, "eu-west-1.convex.cloud", 3, true},
 	{1, "us-east-1.convex.cloud", 3, true},
 	{1, "convex.site", 2, true},
+	{1, "ap-southeast-2.convex.site", 3, true},
+	{1, "ca-central-1.convex.site", 3, true},
 	{1, "eu-west-1.convex.site", 3, true},
 	{1, "us-east-1.convex.site", 3, true},
 	{1, "ac.ru", 2, true},
@@ -8214,6 +8219,7 @@ var r = [10575]Rule{
 	{1, "static-access.net", 2, true},
 	{1, "craft.me", 2, true},
 	{1, "realm.cz", 2, true},
+	{1, "hosting.agentlab.run", 3, true},
 	{1, "ctfd.io", 2, true},
 	{1, "crbts.app", 2, true},
 	{1, "cfolks.pl", 2, true},
@@ -8890,6 +8896,7 @@ var r = [10575]Rule{
 	{1, "freshasite.com", 2, true},
 	{2, "frusky.de", 3, true},
 	{1, "wien.funkfeuer.at", 3, true},
+	{1, "thefusebase.app", 2, true},
 	{1, "fusebase.site", 2, true},
 	{1, "daemon.asia", 2, true},
 	{1, "dix.asia", 2, true},
@@ -9348,6 +9355,11 @@ var r = [10575]Rule{
 	{1, "co.de", 2, true},
 	{1, "lambforge.app", 2, true},
 	{1, "lancert.dev", 2, true},
+	{1, "smithbox.dev", 2, true},
+	{1, "apac.smithbox.dev", 3, true},
+	{1, "aws.smithbox.dev", 3, true},
+	{1, "azure.smithbox.dev", 3, true},
+	{1, "eu.smithbox.dev", 3, true},
 	{1, "shiptoday.app", 2, true},
 	{1, "shiptoday.build", 2, true},
 	{1, "laravel.cloud", 2, true},
@@ -9616,6 +9628,7 @@ var r = [10575]Rule{
 	{1, "net.ru", 2, true},
 	{1, "org.ru", 2, true},
 	{1, "pp.ru", 2, true},
+	{1, "mydoo.page", 2, true},
 	{1, "my.be", 2, true},
 	{1, "mythex.app", 2, true},
 	{1, "hostedpi.com", 2, true},
@@ -10455,6 +10468,7 @@ var r = [10575]Rule{
 	{1, "org.yt", 2, true},
 	{1, "rs.ba", 2, true},
 	{1, "bielsko.pl", 2, true},
+	{1, "unrent.page", 2, true},
 	{1, "urown.cloud", 2, true},
 	{1, "dnsupdate.info", 2, true},
 	{1, "us.org", 2, true},
@@ -10563,6 +10577,7 @@ var r = [10575]Rule{
 	{1, "c-om.us", 2, true},
 	{1, "official.academy", 2, true},
 	{1, "yolasite.com", 2, true},
+	{1, "usercontent.me", 2, true},
 	{1, "loc.cc", 2, true},
 	{1, "ynh.fr", 2, true},
 	{1, "nohost.me", 2, true},
