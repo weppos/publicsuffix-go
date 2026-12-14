@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 79cdcf (Sat Dec 12 19:33:14 2026)"
+const ListVersion = "PSL version 52389f (Sun Dec 13 18:26:39 2026)"
 
-func DefaultRules() [10601]Rule {
+func DefaultRules() [10600]Rule {
 	return r
 }
 
-var r = [10601]Rule{
+var r = [10600]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -9853,7 +9853,6 @@ var r = [10601]Rule{
 	{1, "dynserv.org", 2, true},
 	{1, "now-dns.org", 2, true},
 	{1, "x443.pw", 2, true},
-	{1, "ntdll.top", 2, true},
 	{1, "freeddns.us", 2, true},
 	{1, "nsupdate.info", 2, true},
 	{1, "nerdpol.ovh", 2, true},
