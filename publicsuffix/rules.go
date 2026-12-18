@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 52389f (Sun Dec 13 18:26:39 2026)"
+const ListVersion = "PSL version 19e7f3 (Wed Dec 16 07:47:47 2026)"
 
-func DefaultRules() [10600]Rule {
+func DefaultRules() [10603]Rule {
 	return r
 }
 
-var r = [10600]Rule{
+var r = [10603]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -7021,6 +7021,7 @@ var r = [10600]Rule{
 	{1, "edgekey-staging.net", 2, true},
 	{1, "edgesuite.net", 2, true},
 	{1, "edgesuite-staging.net", 2, true},
+	{1, "onakuru.app", 2, true},
 	{1, "barsy.ca", 2, true},
 	{2, "compute.estate", 3, true},
 	{2, "alces.network", 3, true},
@@ -7935,6 +7936,7 @@ var r = [10600]Rule{
 	{1, "cdn.amba.host", 3, true},
 	{1, "fn.amba.host", 3, true},
 	{1, "go.amba.host", 3, true},
+	{1, "withamp.app", 2, true},
 	{1, "onamp.dev", 2, true},
 	{1, "opentunnel.xyz", 2, true},
 	{1, "antagonist.cloud", 2, true},
@@ -8172,6 +8174,7 @@ var r = [10600]Rule{
 	{2, "otap.co", 3, true},
 	{1, "co.ca", 2, true},
 	{1, "co.com", 2, true},
+	{1, "codara.cloud", 2, true},
 	{1, "sch.ac", 2, true},
 	{1, "dev.cv", 2, true},
 	{1, "store.cv", 2, true},
@@ -9305,7 +9308,6 @@ var r = [10600]Rule{
 	{1, "j.scaleforce.net", 3, true},
 	{1, "sdscloud.pl", 2, true},
 	{1, "unicloud.pl", 2, true},
-	{1, "mircloud.ru", 2, true},
 	{1, "enscaled.sg", 2, true},
 	{1, "jele.site", 2, true},
 	{1, "jelastic.team", 2, true},
@@ -9370,6 +9372,8 @@ var r = [10600]Rule{
 	{1, "on-vapor.com", 2, true},
 	{2, "eth.limo", 3, true},
 	{2, "eth.link", 3, true},
+	{1, "layerbase.tech", 2, true},
+	{1, "app.layerbase.tech", 3, true},
 	{1, "git-repos.de", 2, true},
 	{1, "lcube-server.de", 2, true},
 	{1, "svn-repos.de", 2, true},
@@ -9483,6 +9487,7 @@ var r = [10600]Rule{
 	{1, "hra.health", 2, true},
 	{1, "medusajs.app", 2, true},
 	{1, "medusajs.site", 2, true},
+	{1, "meetsurge.page", 2, true},
 	{1, "miniserver.com", 2, true},
 	{1, "memset.net", 2, true},
 	{1, "messerli.app", 2, true},
@@ -10243,11 +10248,6 @@ var r = [10600]Rule{
 	{1, "wz.io", 2, true},
 	{1, "wz.org", 2, true},
 	{1, "mo-siemens.io", 2, true},
-	{1, "1kapp.com", 2, true},
-	{1, "appchizi.com", 2, true},
-	{1, "applinzi.com", 2, true},
-	{1, "sinaapp.com", 2, true},
-	{1, "vipsinaapp.com", 2, true},
 	{1, "siteleaf.net", 2, true},
 	{1, "skyscribe.site", 2, true},
 	{1, "sliplane.app", 2, true},
@@ -10325,6 +10325,7 @@ var r = [10600]Rule{
 	{1, "novecore.site", 2, true},
 	{1, "staticrun.app", 2, true},
 	{1, "statichost.page", 2, true},
+	{1, "statikcms.app", 2, true},
 	{1, "feedback.ac", 2, true},
 	{1, "forms.ac", 2, true},
 	{1, "assessments.cx", 2, true},
@@ -10475,6 +10476,7 @@ var r = [10600]Rule{
 	{1, "rs.ba", 2, true},
 	{1, "bielsko.pl", 2, true},
 	{1, "unrent.page", 2, true},
+	{1, "tun.unrent.page", 3, true},
 	{1, "urown.cloud", 2, true},
 	{1, "dnsupdate.info", 2, true},
 	{1, "us.org", 2, true},
@@ -10521,6 +10523,7 @@ var r = [10600]Rule{
 	{1, "cpanel.site", 2, true},
 	{1, "wpsquared.site", 2, true},
 	{2, "wadl.top", 3, true},
+	{1, "kk5.uk", 2, true},
 	{1, "wwxx.uk", 2, true},
 	{1, "remotewd.com", 2, true},
 	{1, "editor-canvas.weweb.app", 3, true},
@@ -10577,6 +10580,7 @@ var r = [10600]Rule{
 	{1, "demon.nl", 2, true},
 	{1, "xs4all.space", 2, true},
 	{1, "xtooldevice.com", 2, true},
+	{1, "bkk1.xverstorage.com", 3, true},
 	{2, "xver.run", 3, true},
 	{1, "yandexcloud.net", 2, true},
 	{1, "storage.yandexcloud.net", 3, true},
@@ -10606,7 +10610,6 @@ var r = [10600]Rule{
 	{1, "enterprisecloud.nu", 2, true},
 	{1, "zite.so", 2, true},
 	{1, "zone.id", 2, true},
-	{1, "nett.to", 2, true},
 	{1, "zabc.net", 2, true},
 	{1, "zz.ac", 2, true},
 	{1, "zzo.kr", 2, true},
