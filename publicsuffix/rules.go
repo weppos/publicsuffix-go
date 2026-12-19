@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version 19e7f3 (Wed Dec 16 07:47:47 2026)"
+const ListVersion = "PSL version 12c041 (Fri Dec 18 13:31:39 2026)"
 
-func DefaultRules() [10603]Rule {
+func DefaultRules() [10611]Rule {
 	return r
 }
 
-var r = [10603]Rule{
+var r = [10611]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -8225,6 +8225,7 @@ var r = [10603]Rule{
 	{1, "hosting.agentlab.run", 3, true},
 	{1, "ctfd.io", 2, true},
 	{1, "crbts.app", 2, true},
+	{1, "cutveysites.com", 2, true},
 	{1, "cfolks.pl", 2, true},
 	{1, "cyon.link", 2, true},
 	{1, "cyon.site", 2, true},
@@ -9402,7 +9403,9 @@ var r = [10603]Rule{
 	{1, "we.bs", 2, true},
 	{1, "filegear-sg.me", 2, true},
 	{1, "ggff.net", 2, true},
+	{1, "liveme.page", 2, true},
 	{2, "user.localcert.dev", 4, true},
+	{1, "localhost.cc", 2, true},
 	{1, "localtonet.com", 2, true},
 	{2, "localto.net", 3, true},
 	{1, "lodz.pl", 2, true},
@@ -9478,6 +9481,7 @@ var r = [10603]Rule{
 	{1, "mwcloudnonprod.com", 2, true},
 	{1, "polyspace.com", 2, true},
 	{1, "mayfirst.info", 2, true},
+	{1, "mazeusercontent.co", 2, true},
 	{1, "mcdir.me", 2, true},
 	{1, "mcdir.ru", 2, true},
 	{1, "vps.mcdir.ru", 3, true},
@@ -9889,6 +9893,7 @@ var r = [10603]Rule{
 	{1, "simplesite.pl", 2, true},
 	{1, "123paginaweb.pt", 2, true},
 	{1, "123minsida.se", 2, true},
+	{1, "one9x.app", 2, true},
 	{1, "onid.ca", 2, true},
 	{1, "is-a-fullstack.dev", 2, true},
 	{1, "is-cool.dev", 2, true},
@@ -9929,6 +9934,7 @@ var r = [10603]Rule{
 	{1, "pgfog.com", 2, true},
 	{1, "gotpantheon.com", 2, true},
 	{1, "pantheonsite.io", 2, true},
+	{1, "path.build", 2, true},
 	{2, "paywhirl.com", 3, true},
 	{2, "xmit.co", 3, true},
 	{1, "xmit.dev", 2, true},
@@ -9953,6 +9959,7 @@ var r = [10603]Rule{
 	{2, "tst.site", 3, true},
 	{1, "playcode.site", 2, true},
 	{1, "pley.games", 2, true},
+	{1, "plurabase.app", 2, true},
 	{1, "cans.page", 2, true},
 	{1, "onporter.run", 2, true},
 	{1, "co.bn", 2, true},
@@ -10049,6 +10056,7 @@ var r = [10603]Rule{
 	{1, "resindevice.io", 2, true},
 	{1, "devices.resinstaging.io", 3, true},
 	{1, "retool.app", 2, true},
+	{1, "rigaway.app", 2, true},
 	{1, "itcouldbewor.se", 2, true},
 	{1, "aus.basketball", 2, true},
 	{1, "nz.basketball", 2, true},
@@ -10461,6 +10469,7 @@ var r = [10603]Rule{
 	{1, "ltd.hk", 2, true},
 	{1, "hk.org", 2, true},
 	{1, "it.com", 2, true},
+	{1, "uk.app", 2, true},
 	{1, "umso.co", 2, true},
 	{1, "lifedb.host", 2, true},
 	{1, "uncld.dev", 2, true},
@@ -10505,7 +10514,6 @@ var r = [10603]Rule{
 	{1, "voati.host", 2, true},
 	{1, "voorloper.cloud", 2, true},
 	{2, "vultrobjects.com", 3, true},
-	{1, "wafflecell.com", 2, true},
 	{1, "wal.app", 2, true},
 	{1, "wasmer.app", 2, true},
 	{1, "sm.run", 2, true},
