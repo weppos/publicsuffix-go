@@ -370,6 +370,84 @@ func TestNewRuleUnicode_FromUnicode(t *testing.T) {
 	}
 }
 
+func TestNewRuleUnicode_WildcardAndException(t *testing.T) {
+	testCases := []struct {
+		input string
+		want  *Rule
+	}{
+		{"*", &Rule{Type: WildcardType, Value: "", Length: 2}},
+		{"*.рф", &Rule{Type: WildcardType, Value: "xn--p1ai", Length: 2}},
+		{"*.пример.рф", &Rule{Type: WildcardType, Value: "xn--e1afmkfd.xn--p1ai", Length: 3}},
+		{"!www.ck", &Rule{Type: ExceptionType, Value: "www.ck", Length: 2}},
+		{"!city.рф", &Rule{Type: ExceptionType, Value: "city.xn--p1ai", Length: 2}},
+		{"!пример.рф", &Rule{Type: ExceptionType, Value: "xn--e1afmkfd.xn--p1ai", Length: 2}},
+		{"!食狮.中国", &Rule{Type: ExceptionType, Value: "xn--85x722f.xn--fiqs8s", Length: 2}},
+		{"!bücher.de", &Rule{Type: ExceptionType, Value: "xn--bcher-kva.de", Length: 2}},
+	}
+
+	for _, tc := range testCases {
+		got, err := NewRuleUnicode(tc.input)
+		if err != nil {
+			t.Errorf("NewRuleUnicode(%q) returned error: %v", tc.input, err)
+			continue
+		}
+		if !reflect.DeepEqual(tc.want, got) {
+			t.Errorf("NewRuleUnicode(%q) = %+v, want %+v", tc.input, got, tc.want)
+		}
+	}
+
+	if _, err := NewRuleUnicode("!xn--99999999"); err == nil {
+		t.Errorf("NewRuleUnicode(%q) expected error, got nil", "!xn--99999999")
+	}
+}
+
+func TestNewListFromString_UnicodeException(t *testing.T) {
+	src := `
+// ===BEGIN ICANN DOMAINS===
+*.рф
+!пример.рф
+// ===END ICANN DOMAINS===
+	`
+
+	list, err := NewListFromString(src, nil)
+	if err != nil {
+		t.Fatalf("Parse returned error: %v", err)
+	}
+
+	wantRule := &Rule{Type: ExceptionType, Value: "xn--e1afmkfd.xn--p1ai", Length: 2}
+	if got := list.Find("xn--e1afmkfd.xn--p1ai", nil); !reflect.DeepEqual(wantRule, got) {
+		t.Errorf("Find(%q) = %+v, want %+v", "xn--e1afmkfd.xn--p1ai", got, wantRule)
+	}
+
+	testCases := []struct {
+		input string
+		want  string
+		err   bool
+	}{
+		{"xn--e1afmkfd.xn--p1ai", "xn--e1afmkfd.xn--p1ai", false},
+		{"www.xn--e1afmkfd.xn--p1ai", "xn--e1afmkfd.xn--p1ai", false},
+		{"other.xn--p1ai", "", true},
+		{"www.other.xn--p1ai", "www.other.xn--p1ai", false},
+	}
+
+	for _, tc := range testCases {
+		got, err := DomainFromListWithOptions(list, tc.input, nil)
+		if tc.err {
+			if err == nil {
+				t.Errorf("Domain(%q) = %q, want error", tc.input, got)
+			}
+			continue
+		}
+		if err != nil {
+			t.Errorf("Domain(%q) returned error: %v", tc.input, err)
+			continue
+		}
+		if got != tc.want {
+			t.Errorf("Domain(%q) = %q, want %q", tc.input, got, tc.want)
+		}
+	}
+}
+
 type ruleMatchTestCase struct {
 	rule     *Rule
 	input    string
