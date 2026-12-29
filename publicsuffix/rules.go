@@ -3,13 +3,13 @@
 
 package publicsuffix
 
-const ListVersion = "PSL version d72955 (Mon Dec 21 22:43:22 2026)"
+const ListVersion = "PSL version fb7b2f (Wed Dec 23 14:21:45 2026)"
 
-func DefaultRules() [10628]Rule {
+func DefaultRules() [10637]Rule {
 	return r
 }
 
-var r = [10628]Rule{
+var r = [10637]Rule{
 	{1, "ac", 1, false},
 	{1, "com.ac", 2, false},
 	{1, "edu.ac", 2, false},
@@ -8222,8 +8222,10 @@ var r = [10628]Rule{
 	{1, "feste-ip.net", 2, true},
 	{1, "knx-server.net", 2, true},
 	{1, "static-access.net", 2, true},
+	{1, "merka.space", 2, true},
 	{1, "craft.me", 2, true},
 	{1, "realm.cz", 2, true},
+	{1, "hosting.agentlab.page", 3, true},
 	{1, "hosting.agentlab.run", 3, true},
 	{1, "ctfd.io", 2, true},
 	{1, "crbts.app", 2, true},
@@ -9368,6 +9370,7 @@ var r = [10628]Rule{
 	{1, "kiloapps.io", 2, true},
 	{1, "kinghost.net", 2, true},
 	{1, "uni5.net", 2, true},
+	{1, "kleap.io", 2, true},
 	{1, "kliv.site", 2, true},
 	{1, "koobin.events", 2, true},
 	{1, "webthings.io", 2, true},
@@ -9492,6 +9495,7 @@ var r = [10628]Rule{
 	{1, "hb.cldmail.ru", 3, true},
 	{1, "mailerpage.io", 2, true},
 	{1, "subscribepage.io", 2, true},
+	{1, "onmajoriso.com", 2, true},
 	{1, "matlab.cloud", 2, true},
 	{1, "modelscape.com", 2, true},
 	{1, "mwcloudnonprod.com", 2, true},
@@ -9505,6 +9509,7 @@ var r = [10628]Rule{
 	{1, "mediatech.by", 2, true},
 	{1, "mediatech.dev", 2, true},
 	{1, "hra.health", 2, true},
+	{1, "appmedo.com", 2, true},
 	{1, "medusajs.app", 2, true},
 	{1, "medusajs.site", 2, true},
 	{1, "meetsurge.page", 2, true},
@@ -9923,9 +9928,11 @@ var r = [10628]Rule{
 	{2, "oaiusercontent.com", 3, true},
 	{1, "chatgpt.site", 2, true},
 	{1, "opencraft.hosting", 2, true},
+	{1, "co.cv", 2, true},
 	{1, "16-b.it", 2, true},
 	{1, "32-b.it", 2, true},
 	{1, "64-b.it", 2, true},
+	{1, "pride.moe", 2, true},
 	{1, "orsites.com", 2, true},
 	{1, "operaunite.com", 2, true},
 	{2, "customer-oci.com", 3, true},
@@ -9974,6 +9981,7 @@ var r = [10628]Rule{
 	{1, "playcode.site", 2, true},
 	{1, "pley.games", 2, true},
 	{1, "plurabase.app", 2, true},
+	{1, "poehali.ws", 2, true},
 	{1, "cans.page", 2, true},
 	{1, "onporter.run", 2, true},
 	{1, "co.bn", 2, true},
@@ -9983,6 +9991,7 @@ var r = [10628]Rule{
 	{1, "httpbin.org", 2, true},
 	{2, "prairielearn-user-content.com", 3, true},
 	{1, "prequalifyme.today", 2, true},
+	{1, "previewship.net", 2, true},
 	{1, "xen.prgmr.com", 3, true},
 	{1, "ec.cc", 2, true},
 	{1, "eu.cc", 2, true},
@@ -10050,6 +10059,7 @@ var r = [10628]Rule{
 	{1, "rwx.run", 2, true},
 	{1, "rhcloud.com", 2, true},
 	{1, "instances.spawn.cc", 3, true},
+	{1, "apps.redo.cloud", 3, true},
 	{2, "clusters.rdpa.co", 4, true},
 	{2, "srvrless.rdpa.co", 4, true},
 	{1, "reliantlabs.dev", 2, true},
@@ -10233,7 +10243,6 @@ var r = [10628]Rule{
 	{1, "gov.scot", 2, true},
 	{1, "service.gov.scot", 3, true},
 	{1, "mygov.scot", 2, true},
-	{1, "scrysec.com", 2, true},
 	{1, "client.scrypted.io", 3, true},
 	{1, "firewall-gateway.com", 2, true},
 	{1, "firewall-gateway.de", 2, true},
