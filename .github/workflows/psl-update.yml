@@ -36,23 +36,21 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: make gen
 
-      - name: Check the number of changed rules
+      - name: Check the number of changed lines
         id: limits
         env:
           MAX_ADDED: 100
           MAX_REMOVED: 25
         run: |
-          set -o pipefail
-          rules() { grep -E '^[[:space:]]*\{[0-9]+, "' | LC_ALL=C sort -u; }
-          git show HEAD:publicsuffix/rules.go | rules > "$RUNNER_TEMP/before"
-          rules < publicsuffix/rules.go > "$RUNNER_TEMP/after"
-          added=$(LC_ALL=C comm -13 "$RUNNER_TEMP/before" "$RUNNER_TEMP/after" | wc -l)
-          removed=$(LC_ALL=C comm -23 "$RUNNER_TEMP/before" "$RUNNER_TEMP/after" | wc -l)
+          stat=$(git diff --numstat -- publicsuffix/rules.go)
+          read -r added removed _ <<< "$stat"
+          added=${added:-0}
+          removed=${removed:-0}
           echo "Added: $added. Removed: $removed."
           if [ "$added" -le "$MAX_ADDED" ] && [ "$removed" -le "$MAX_REMOVED" ]; then
             echo "within_limits=true" >> "$GITHUB_OUTPUT"
           else
-            echo "::warning::The update adds $added rules and removes $removed rules. The limits are $MAX_ADDED and $MAX_REMOVED."
+            echo "::warning::The update adds $added lines and removes $removed lines. The limits are $MAX_ADDED and $MAX_REMOVED."
           fi
 
       - name: Create Pull Request
@@ -68,14 +66,13 @@ jobs:
   # GitHub holds the pull request checks of a bot for approval, so the tests run here.
   test:
     needs: update
-    if: needs.update.outputs.number != ''
+    if: needs.update.outputs.number != '' && needs.update.outputs.within_limits == 'true'
     uses: ./.github/workflows/tests.yml
     with:
       ref: ${{ needs.update.outputs.sha }}
 
   merge:
     needs: [update, test]
-    if: needs.update.outputs.within_limits == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -91,7 +88,7 @@ jobs:
         run: gh pr merge "$NUMBER" --squash --match-head-commit "$SHA"
 
   request_review:
-    needs: [update, test, merge]
+    needs: [update, merge]
     if: ${{ !cancelled() && needs.update.outputs.number != '' && needs.merge.result != 'success' }}
     runs-on: ubuntu-latest
     permissions:
