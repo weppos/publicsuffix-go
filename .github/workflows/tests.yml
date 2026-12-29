@@ -41,7 +41,7 @@ jobs:
         run: ./test.sh
 
       # A called run reports the commit of the caller, not the tested commit.
-      - uses: codecov/codecov-action@v7.1.1
+      - uses: codecov/codecov-action@v7.2.0
         if: ${{ !inputs.ref }}
         with:
           files: ./coverage.txt
