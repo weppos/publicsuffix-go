@@ -83,3 +83,21 @@ func TestEffectiveTLDPlusOne(t *testing.T) {
 		}
 	}
 }
+
+func TestEffectiveTLDPlusOneIPAddress(t *testing.T) {
+	testCases := []string{
+		"127.0.0.1",
+		"192.168.1.1",
+		"::1",
+		"::ffff:10.0.0.1",
+	}
+
+	for _, testCase := range testCases {
+		ws, we := wpsl.EffectiveTLDPlusOne(testCase)
+		xs, xe := xpsl.EffectiveTLDPlusOne(testCase)
+
+		if ws != xs || (we == nil) != (xe == nil) {
+			t.Errorf("EffectiveTLDPlusOne(%v): x/psl -> (%v, %v) != w/psl -> (%v, %v)", testCase, xs, xe, ws, we)
+		}
+	}
+}

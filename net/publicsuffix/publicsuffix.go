@@ -3,6 +3,7 @@
 package publicsuffix
 
 import (
+	"fmt"
 	"net/netip"
 	"strings"
 
@@ -42,5 +43,9 @@ func PublicSuffix(domain string) (publicSuffix string, icann bool) {
 // EffectiveTLDPlusOne returns the effective top level domain plus one more label.
 // For example, the eTLD+1 for "foo.bar.golang.org" is "golang.org".
 func EffectiveTLDPlusOne(domain string) (string, error) {
+	// PublicSuffix returns an IP address unchanged, so it has no eTLD+1.
+	if _, err := netip.ParseAddr(domain); err == nil {
+		return "", fmt.Errorf("publicsuffix: cannot derive eTLD+1 for domain %q", domain)
+	}
 	return psl.Domain(domain)
 }
