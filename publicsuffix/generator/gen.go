@@ -76,6 +76,25 @@ type githubCommitter struct {
 	Date time.Time `json:"date"`
 }
 
+func do(req *http.Request) ([]byte, error) {
+	resp, err := http.DefaultClient.Do(req)
+	if err != nil {
+		return nil, fmt.Errorf("http.DefaultClient.Do: %w", err)
+	}
+	defer resp.Body.Close()
+
+	body, err := io.ReadAll(resp.Body)
+	if err != nil {
+		return nil, fmt.Errorf("io.ReadAll: %w", err)
+	}
+
+	if resp.StatusCode != http.StatusOK {
+		return nil, fmt.Errorf("unexpected status code: %d %s", resp.StatusCode, body)
+	}
+
+	return body, nil
+}
+
 func extractHeadInfo(ctx context.Context) (*headInfo, error) {
 	req, err := http.NewRequestWithContext(ctx, "GET", "https://api.github.com/repos/publicsuffix/list/commits", nil)
 	if err != nil {
@@ -87,19 +106,9 @@ func extractHeadInfo(ctx context.Context) (*headInfo, error) {
 		req.Header.Set("Authorization", "Bearer "+token)
 	}
 
-	resp, err := http.DefaultClient.Do(req)
+	respString, err := do(req)
 	if err != nil {
-		return nil, fmt.Errorf("http.DefaultClient.Do: %w", err)
-	}
-	defer resp.Body.Close()
-
-	respString, err := io.ReadAll(resp.Body)
-	if err != nil {
-		return nil, fmt.Errorf("io.ReadAll: %w", err)
-	}
-
-	if resp.StatusCode != http.StatusOK {
-		return nil, fmt.Errorf("unexpected status code: %d %s", resp.StatusCode, respString)
+		return nil, err
 	}
 
 	var respBody []githubNodes
@@ -201,19 +210,9 @@ func fetchList(ctx context.Context, url string) (string, error) {
 		return "", fmt.Errorf("http.NewRequestWithContext: %w", err)
 	}
 
-	resp, err := http.DefaultClient.Do(req)
+	body, err := do(req)
 	if err != nil {
-		return "", fmt.Errorf("http.DefaultClient.Do: %w", err)
-	}
-	defer resp.Body.Close()
-
-	if resp.StatusCode != http.StatusOK {
-		return "", fmt.Errorf("unexpected status code: %d", resp.StatusCode)
-	}
-
-	body, err := io.ReadAll(resp.Body)
-	if err != nil {
-		return "", fmt.Errorf("io.ReadAll: %w", err)
+		return "", err
 	}
 
 	content := string(body)
