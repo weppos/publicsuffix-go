@@ -251,14 +251,17 @@ func NewRule(content string) (*Rule, error) {
 
 // NewRuleUnicode is like NewRule, but expects the content to be encoded in Unicode (U-labels).
 func NewRuleUnicode(content string) (*Rule, error) {
-	var err error
-
-	content, err = ToASCII(content)
+	rule, err := NewRule(content)
 	if err != nil {
 		return nil, err
 	}
 
-	return NewRule(content)
+	rule.Value, err = ToASCII(rule.Value)
+	if err != nil {
+		return nil, err
+	}
+
+	return rule, nil
 }
 
 // MustNewRule is like NewRule, but panics if the content cannot be parsed.
